@@ -4,9 +4,9 @@ sakura-jekyll-version: 0.9.1
 title: Sakura Jekyll (modified) # Change this to your site name.
 description:
 url:
-baseurl:
+baseurl: 'https://notes.glosse.me/aw/'
 author: 
-    twitter: '' # twitter user name here
+    twitter: 'funnyprettynice' # twitter user name here
 license: 'all rights reserved.'
 lang: en
 
@@ -20,7 +20,7 @@ defaults:
       type: 'posts'
     values:
       layout: 'post'
-      author:  'sakura' # Set this to default author
+      author:  'eliana' # Set this to default author
 
 
 # Third-party services
@@ -28,19 +28,19 @@ defaults:
 google_analytics:
 disqus_shortname:
 twitter:
-    username:
+    username: funnyprettynice
     card: summary
 
 # Includes an icon in the 'ABOUT' page for each username you enter
 footer-links:
-  dribbble:
-  email:
+  dribbble: etmr
+  email: eliana@32bit.cafe
   facebook:
-  flickr:
-  github:
-  instagram:
+  flickr: jubilancy
+  github: jubilancy
+  instagram: elliekkuma
   linkedin:
-  pinterest:
+  pinterest: elliekkuma
   rss: True # just type anything here for a working RSS icon
   twitter:
   stackoverflow: # your stackoverflow profile, e.g. "users/50476/bart-kiers"
